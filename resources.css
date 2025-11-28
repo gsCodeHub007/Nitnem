@@ -1,0 +1,175 @@
+body {
+    margin: 0;
+    font-family: serif;
+    background: #f9f9f9;
+}
+
+/* Page title */
+.page-title {
+    text-align: center;
+    font-size: 50px;
+    margin-top: 120px;
+    margin-bottom: 40px;
+}
+
+/* Container */
+.resources-container {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 60px;
+}
+
+/* Resource Card */
+.resource-card {
+    display: flex;
+    background: white;
+    border-radius: 16px;
+    padding: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.18);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.resource-card:hover {
+    transform: scale(1.01);
+    box-shadow: 0 0 25px rgba(0,0,0,0.25);
+}
+
+.card-img {
+    width: 220px;
+    height: 110px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.card-right {
+    padding-left: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title {
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.card-desc {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.learn-more-btn {
+    width: 160px;
+    padding: 8px 0;
+    background: #444;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.learn-more-btn:hover {
+    background: #000;
+}
+
+/* MODAL */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    display: flex;
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    width: 80%;
+    max-width: 900px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    animation: pop 0.25s ease-out;
+}
+
+@keyframes pop {
+    from { transform: scale(0.85); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+#closeModal {
+    position: absolute;
+    font-size: 32px;
+    right: 40px;
+    top: 20px;
+    cursor: pointer;
+}
+
+.modal-left img {
+    width: 280px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.modal-right {
+    padding-left: 25px;
+    flex: 1;
+}
+
+.modal-right h2 {
+    margin-top: 0;
+}
+
+.modal-buttons {
+    margin-top: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: black;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+.btn:hover {
+    background: #444;
+}
+
+/* MOBILE RESPONSIVE */
+@media(max-width: 700px) {
+
+    .resource-card {
+        flex-direction: column;
+    }
+
+    .card-img {
+        width: 100%;
+        height: 180px;
+    }
+
+    .card-right {
+        padding-left: 0;
+    }
+
+    .modal-content {
+        flex-direction: column;
+        width: 95%;
+    }
+
+    .modal-left img {
+        width: 100%;
+    }
+
+    .modal-right {
+        padding-left: 0;
+        margin-top: 20px;
+    }
+}

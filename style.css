@@ -1,0 +1,841 @@
+/* ==================================================
+   RESET + BASE STYLING
+   ================================================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Georgia", serif;
+  background: #fdfdfb;
+}
+
+/* ==================================================
+   NAVBAR (DESKTOP DEFAULT)
+   ================================================== */
+.navbar-container {
+  width: 100%;
+  padding: 20px 0;
+  display: flex;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: #fdfdfb;
+  z-index: 1000;
+  border-top: 2px black solid;
+  border-left: 2px black solid;
+  border-right: 2px black solid;
+}
+
+.navbar {
+  width: 90%;
+  background: #fff;
+  padding: 12px 25px;
+  border: 2px solid #000;
+  border-radius: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.logo img {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+
+.home-page{
+  color: black;
+  text-decoration: none;
+}
+
+/* Right side menu (desktop only) */
+.right-side {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 32px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+
+/* Support button (desktop) */
+.support-btn {
+  background: #ff8c41;
+  padding: 8px 18px;
+  color: #fff;
+  font-weight: bold;
+  border-radius: 20px;
+  border: 2px solid #000;
+  text-decoration: none;
+}
+
+.support-btn:hover {
+  opacity: 0.85;
+}
+
+/* Hamburger icon (hidden on desktop) */
+.menu-icon {
+  display: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* Spacing to prevent navbar overlap */
+#hero {
+  padding-top: 120px;
+  border: 2px black solid;
+    border-radius: 20px;
+}
+
+/* ==================================================
+   MOBILE MODE (≤768px)
+   ================================================== */
+@media (max-width: 768px) {
+
+  /* show hamburger */
+  .menu-icon {
+    display: block;
+  }
+
+  /* hide desktop right-side menu */
+  .right-side {
+    display: none;
+  }
+}
+
+/* ==================================================
+   CUSTOM MOBILE DROPDOWN (SEPARATE BOX)
+   ================================================== */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 88px;    /* matches navbar bottom */
+  left: 5%;
+  width: 90%;
+
+  background: #333;
+  padding: 18px 16px;
+  border-radius: 16px;
+  z-index: 1200;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.dropdown-menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.dropdown-menu a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 17px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  display: block;
+}
+
+/* hover highlight */
+.dropdown-menu a:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* "Support Us" inside dropdown → simple text */
+.dropdown-menu .mobile-support {
+  font-weight: 600;
+}
+
+/* force dropdown hidden on desktop */
+@media (min-width: 769px) {
+  .dropdown-menu {
+    display: none !important;
+  }
+}
+
+.page-container {
+  width: min(1200px, 90%);
+  margin: 0 auto;
+  
+}
+
+/* Hero content sits below the fixed navbar */
+.hero-content {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 56px 0 80px;
+  min-height: 420px;
+}
+
+/* LEFT: text */
+.hero-text {
+  flex: 1 1 52%;
+  font-family: "Playfair Display", Georgia, serif;
+  color: #111;
+}
+
+/* Title styling — careful sizing to match screenshot feeling */
+.title-line {
+  display: flex;
+  align-items: baseline;
+  gap: 0px;
+  font-weight: 900;
+  margin-bottom: 6px;
+  line-height: 0.9;
+}
+
+/* "Expl" left part — orange and largest */
+.title-expl-left {
+  color: #ff8c41; /* orange */
+  font-size: 100px;
+  letter-spacing: -1px;
+  display: inline-block;
+}
+
+/* "ore" right part — black and slightly smaller */
+.title-expl-right {
+  color: #111;
+  font-size: 90px;
+  display: inline-block;
+  margin-left: 0px;
+}
+
+/* small 'the' near first line — subtle */
+.title-the {
+  color: #ff8c41;
+  font-size: 25px;
+  font-weight: 600;
+  margin-left: 12px;
+  transform: translateY(-16px);
+  opacity: 0.95;
+}
+
+/* second title line */
+.title-line-2 {
+  margin-top: 6px;
+  display: flex;
+  gap: 10px;
+  align-items: baseline;
+  margin-bottom: 18px;
+}
+
+/* "Tradition and" orange & medium */
+.title-tradition {
+  color: #ff8c41;
+  font-size: 54px;
+  font-weight: 700;
+}
+
+/* "Heritage" black & same baseline but heavier */
+.title-heritage {
+  color: #111;
+  font-size: 54px;
+  font-weight: 700;
+  margin-left: 6px;
+}
+
+/* paragraph */
+.hero-sub {
+  font-size: 14px;
+  color: #222;
+  max-width: 460px;
+  margin-top: 8px;
+  letter-spacing: 0.2px;
+  font-weight: 400;
+}
+
+/* RIGHT: slider */
+.hero-slider {
+  width: 100%;
+  aspect-ratio: 500 / 543;
+  max-width: 480px;   /* Desktop limit */
+  min-width: 260px;   /* Keeps good height on mobile */
+  position: relative;
+  border-radius: 16px;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+/* slides: stacked absolutely */
+.hero-slider .slide {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transform: scale(1.02);
+  transition: opacity 900ms ease, transform 900ms ease;
+}
+
+/* visible slide */
+.hero-slider .slide.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* small rounded corners like screenshot */
+.hero-slider .slide {
+  border-radius: 16px;
+}
+
+/* ---------- RESPONSIVE: MOBILE (stacked) ---------- */
+@media (max-width: 768px) {
+  .hero-content {
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    margin: 0 auto;
+    padding: 28px 0 40px;
+    gap: 22px;
+  }
+
+  .hero-text {
+    width: 100%;
+    text-align: left;
+    order: 0;
+  }
+
+  .title-expl-left { font-size: 48px; }
+  .title-expl-right { font-size: 42px; }
+  .title-the { transform: translateY(-10px); font-size: 16px; }
+  .title-tradition, .title-heritage { font-size: 28px; }
+  .hero-sub { max-width: 100%; font-size: 14px; }
+
+  .hero-slider {
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 500 / 543;
+    border-radius: 12px;
+  }
+}
+
+/* ensure navbar spacing remains comfortable */
+#hero { padding-top: 120px; }
+                                                                     /************Preserve section**************/
+.preserve-section {
+  width: 100%;
+  padding: 5rem 8rem;
+  margin: auto;
+  font-family: "Playfair Display", serif;
+  text-align: center;
+    border: 2px black solid;
+    border-radius: 20px;
+}
+
+/* Main container (image + heading setup) */
+.preserve-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* Image */
+.preserve-image img {
+  width: 100%;
+  aspect-ratio: 708 / 377;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Heading */
+.preserve-text h2 {
+  margin: 0;
+  line-height: 1.15;
+}
+
+.preserve-text h2 .big {
+  display: block;
+  font-size: clamp(32px, 6vw, 64px);
+  font-weight: 700;
+}
+
+.preserve-text h2 .small {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: clamp(20px, 4vw, 36px);
+  font-weight: 400;
+  color: #338699;
+}
+
+/* Caption */
+.preserve-caption {
+  font-size: clamp(12px, 1.5vw, 16px);
+  max-width: 1000px;
+  margin: 1rem auto 0;
+}
+
+/* ---------- Desktop layout ---------- */
+@media (min-width: 900px) {
+  .preserve-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;        /* centers text vertically */
+    justify-content: space-between;
+    gap: 4rem;                  /* adds bigger space between image and text */
+  }
+
+  /* Make the image bigger */
+  .preserve-image img {
+    width: 100%;
+    max-width: 800px;           /* increase this if you want even wider */
+    height: auto;
+  }
+
+  /* Right text block */
+  .preserve-text {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    /* centers the heading vertically */
+  }
+
+  /* Bigger gap between heading and the caption */
+  .preserve-caption {
+    margin-top: 8rem;
+  }
+}
+                                                                  /*************Manuscript*section*************/
+/* ================= MANUSCRIPTS SECTION ================= */
+:root {
+  --card-w: 270px;     /* base width */
+  --card-h: 364px;     /* base height */
+  --card-gap: 28px;
+  --card-radius: 12px;
+  --card-bg: #f7f7f9;
+  --accent: #ff8c41;
+}
+
+/* container */
+.manuscripts-section {
+  padding: 56px 0 48px;
+  background: transparent;
+  font-family: "Playfair Display", Georgia, serif;
+      border: 2px black solid;
+    border-radius: 20px;
+}
+
+.manuscripts-inner {
+  width: 90%;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+/* heading */
+.manuscripts-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.manuscripts-title {
+  font-size: clamp(28px, 4.6vw, 48px);
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.manuscripts-title .accent {
+  color: var(--accent);
+}
+
+/* track (desktop: row layout; mobile: horizontal snap slider) */
+.manuscripts-track {
+  display: flex;
+  gap: var(--card-gap);
+  align-items: flex-start;
+  justify-content: center;
+  margin: 12px 0 20px;
+}
+
+/* card base */
+.manuscript-card {
+  width: var(--card-w);
+  min-width: var(--card-w);
+  height: var(--card-h);
+  background: var(--card-bg);
+  border-radius: var(--card-radius);
+  padding: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  transition: all 320ms cubic-bezier(.2,.9,.2,1);
+  box-sizing: border-box;
+  border: 2px solid rgba(0,0,0,0.06);
+}
+
+/* image */
+.card-image {
+  width: 100%;
+  height: calc(var(--card-h) * 0.38); /* approximate image proportion */
+  border-radius: 8px;
+  overflow: hidden;
+  background: #ddd;
+  margin-bottom: 10px;
+  flex-shrink: 0;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* title and description */
+.card-title {
+  font-size: 16px;
+  line-height: 1.1;
+  margin: 6px 0 8px;
+  color: #111;
+  font-weight: 600;
+}
+
+.card-title-sub {
+  font-size: 13px;
+  color: #333;
+  font-weight: 400;
+  display: block;
+}
+
+.card-desc {
+  font-size: 12.5px;
+  color: #5a5a5a;
+  flex: 1 1 auto;
+  margin-bottom: 12px;
+  line-height: 1.25;
+}
+
+/* learn more button */
+.card-btn {
+  display: inline-block;
+  align-self: center;
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 20px;
+  background: #222;
+  color: #fff;
+  font-size: 13px;
+  border: none;
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+/* hover effect (desktop) -> push other cards aside: increase width */
+@media (min-width: 900px) {
+  .manuscripts-track {
+    justify-content: center;
+  }
+
+  .manuscript-card:hover {
+    width: calc(var(--card-w) * 1.18);    /* grow 18% */
+    min-width: calc(var(--card-w) * 1.18);
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+    z-index: 5;
+    border-color: rgba(0,0,0,0.12);
+  }
+}
+
+/* ===== Mobile: horizontal snap slider with center zoom ===== */
+@media (max-width: 899px) {
+  .manuscripts-track {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+    padding: 0 12vw;           /* show partial side cards (approx 20%) */
+    gap: calc(var(--card-gap) * 0.6);
+    justify-content: flex-start;
+  }
+
+  .manuscript-card {
+    scroll-snap-align: center;
+    flex: 0 0 var(--card-w);
+    margin: 0;
+  }
+
+  /* center card gets scaled by JS (class .center) */
+  .manuscript-card.center {
+    transform: scale(1.08);
+    transition: transform 300ms cubic-bezier(.2,.9,.2,1);
+    z-index: 4;
+  }
+
+  /* keep hover style minimal on mobile */
+  .manuscript-card:active,
+  .manuscript-card:focus-within {
+    transform: translateY(-4px);
+  }
+}
+
+/* footer description */
+.manuscripts-footer {
+  margin-top: 90px;
+  text-align: center;
+  color: #d15717;
+  font-size: clamp(12px, 1.6vw, 14px);
+  max-width: 1000px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+                                                                      /***************ARCHIVE****************/
+
+.archive-section {
+    width: 100%;
+    padding: 40px 0;
+        border: 2px black solid;
+    border-radius: 20px;
+}
+
+.archive-section h1 {
+    font-size: 52px;
+    font-family: serif;
+    margin-left: 150px;
+    margin-bottom: 100px;
+}
+
+.archive-container {
+    width: 1288px;
+    height: 490px;
+    margin: 0 auto;
+    position: relative;
+    margin-bottom: 200px;
+}
+
+/* General Image Behavior */
+.archive-container .img {
+    position: absolute;
+    object-fit: cover;
+    cursor: pointer;
+    transition: transform 0.25s ease;
+    border-radius: 3px;
+}
+
+.archive-container .img:hover {
+    transform: scale(1.05);
+}
+
+/* EXACT POSITIONING — Desktop */
+.darbar {
+    width: 283px; height: 491px;
+    left: 0px; top: 0px;
+}
+
+.p10 {
+    width: 177px; height: 221px;
+    left: 310px; top: 0px;
+}
+
+.meenakari {
+    width: 145px; height: 91px;
+    left: 510px; top: 0px;
+}
+
+.singhs {
+    width: 399px; height: 104px;
+    left: 680px; top: 0px;
+}
+
+.suroop {
+    width: 132px; height: 99px;
+    left: 1125px; top: 0px;
+}
+
+/* ROW 2 */
+.img.hukam {
+    width: 107px;
+    height: 170px;
+    object-fit: cover;
+    position: absolute;
+    top: 130px;     /* use your actual values */
+    left: 530px;
+    z-index: 10;
+}
+
+
+.amritsar {
+    width: 205px; height: 194px;
+    left: 675px; top: 118px;
+}
+
+.moolmatra {
+    width: 148px; height: 198px;
+    left: 918px; top: 123px;
+}
+
+/* ROW 3 */
+.akali {
+    width: 163px; height: 254px;
+    left: 320px; top: 240px;
+}
+
+.katar {
+    width: 250px; height: 163px;
+    left: 520px; top: 330px;
+}
+
+.randhir {
+    width: 113px; height: 156px;
+    left: 810px; top: 338px;
+}
+
+.sword {
+    width: 87px; height: 145px;
+    left: 965px; top: 345px;
+}
+
+.nihung {
+    width: 191px; height: 368px;
+    left: 1100px; top: 120px;
+}
+
+/* ---------- MOBILE VIEW (Pinterest layout) ---------- */
+@media (max-width: 768px) {
+
+    .archive-section h1 {
+        margin-left: 10px;
+        font-size: 34px;
+    }
+
+    .archive-container {
+        width: 100%;
+        height: auto;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 10px;
+        position: static;
+    }
+
+    .archive-container .img {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+}
+                                                              /*********************FOOTER***********************/
+                
+.footer {
+    width: 100%;
+    padding: 3rem 10rem;
+    border: 2px black solid;
+    border-radius: 20px;
+}
+
+.footer-container {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+/* Subscribe Box */
+.footer-subscribe .subscribe-box {
+    width: 280px;
+    background: #5ea3ad;
+    padding: 30px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.subscribe-input {
+    width: 100%;
+    height: 40px;
+    background: #d9d9d9;
+    border-radius: 3px;
+    margin-bottom: 20px;
+}
+
+/* Links */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    font-size: 18px;
+}
+
+.footer-links a {
+    color: black;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* Social + Support */
+.footer-social .icons {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 15px;
+}
+
+.support-btn {
+    background: #f09248;
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* --------------------------- */
+/* 📱 MOBILE — OPTION C LAYOUT */
+/* --------------------------- */
+
+@media (max-width: 768px) {
+
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 25px;
+    }
+
+    .footer-subscribe .subscribe-box {
+        width: 90%;
+    }
+
+    .footer-links {
+        width: 100%;
+        align-items: center;
+        font-size: 17px;
+        gap: 10px;
+    }
+
+    .footer-social .icons {
+        justify-content: center;
+    }
+
+    .support-btn {
+        margin-top: 10px;
+    }
+}

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resources</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="resources.css">
+</head>
+
+<body>
+
+<!-- HEADER (Same as other pages) -->
+    <header class="navbar-container">
+        <nav class="navbar">
+            <div class="logo">
+                <img src="assests/images/logo.png" alt="logo">
+                <a href="index.html" class="home-page">NITNEM</a>
+            </div>
+
+            <div class="menu-icon" onclick="toggleMenu()">&#9776;</div>
+
+            <div class="right-side" id="menu-links">
+                <ul class="nav-links">
+                    <li><a href="about.html"><b>About</b></a></li>
+                    <li><a href="media.html"><b>Media</b></a></li>
+                    <li><a href="resources.html"><b>Resources</b></a></li>
+                    <li><a href="#"><b>Store</b></a></li>
+                    <li><a href="#"><b>Reach Us</b></a></li>
+                </ul>
+                <a href="#" class="support-btn">Support us</a>
+            </div>
+        </nav>
+
+        <div class="dropdown-menu" id="dropdown-menu">
+            <ul>
+                <li><a href="about.html">About</a></li>
+                <li><a href="media.html">Media</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="#">Store</a></li>
+                <li><a href="#">Reach Us</a></li>
+                <li><a href="#" class="mobile-support">Support us</a></li>
+            </ul>
+        </div>
+    </header>
+
+<h1 class="page-title">View Collection</h1>
+
+<div id="resourcesContainer" class="resources-container"></div>
+
+<!-- MODAL (Reused dynamically) -->
+<div id="resourceModal" class="modal">
+    <div class="modal-content">
+        <span id="closeModal">&times;</span>
+
+        <div class="modal-left">
+            <img id="modalImg" src="">
+        </div>
+
+        <div class="modal-right">
+            <h2 id="modalTitle"></h2>
+            <p id="modalDesc"></p>
+
+            <div class="modal-buttons">
+                <a id="modalPreview" class="btn" target="_blank">Preview</a>
+                <a id="modalDownload" class="btn">Download</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER (Same as all pages) -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-subscribe">
+                <div class="subscribe-box">
+                    <div class="subscribe-input"></div>
+                    <h3>SUBSCRIBE US</h3>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <a href="about.html">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Puratan Granths</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Explore Manuscripts</a>
+            </div>
+
+            <div class="footer-social">
+                <div class="icons">
+                    <i class="icon instagram"></i>
+                    <i class="icon facebook"></i>
+                    <i class="icon youtube"></i>
+                    <i class="icon twitter"></i>
+                </div>
+                <button class="support-btn">Support us</button>
+            </div>
+
+        </div>
+    </footer>
+
+<script src="resources.js"></script>
+</body>
+</html>

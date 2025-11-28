@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nitnem | Tradition & Heritage</title>
+  <!-- Playfair Display -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section id="hero">
+    <header class="navbar-container">
+      <nav class="navbar">
+
+        <!-- LEFT: Logo -->
+        <div class="logo">
+            <img src="assests/images/logo.png" alt="logo">
+            <a href="index.html" class="home-page">NITNEM</a>
+        </div>
+
+        <!-- RIGHT: Hamburger + Menu -->
+        <div class="menu-icon" onclick="toggleMenu()">
+            &#9776;
+        </div>
+
+        <div class="right-side" id="menu-links">
+            <ul class="nav-links">
+                <li><a href="about.html"><b>About</b></a></li>
+                <li><a href="media.html"><b>Media</b></a></li>
+                <li><a href="resources.html"><b>Resources</b></a></li>
+                <li><a href="#"><b>Store</b></a></li>
+                <li><a href="#"><b>Reach Us</b></a></li>
+            </ul>
+            <a href="#" class="support-btn">Support us</a>
+        </div>
+      </nav>
+      <!-- DROPDOWN MENU FOR MOBILE (hidden by default) -->
+      <div class="dropdown-menu" id="dropdown-menu" aria-hidden="true">
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="media.html">Media</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="#">Store</a></li>
+          <li><a href="#">Reach Us</a></li>
+          <!-- Support shown as a plain menu item in mobile -->
+          <li><a href="#" class="mobile-support">Support us</a></li>
+        </ul>
+      </div>
+    </header>
+    
+    <div class="page-container">
+    <!-- NEW HERO CONTENT: text + slider -->
+    <div class="hero-content container">
+      <div class="hero-text">
+        <!-- Big title with split colors and sizes -->
+        <h1 class="title-line">
+          <span class="title-expl-left">Expl</span><span class="title-expl-right">ore</span>
+          <span class="title-the">the</span>
+        </h1>
+
+        <h2 class="title-line-2">
+          <span class="title-tradition">Tradition and</span>
+          <span class="title-heritage">Heritage</span>
+        </h2>
+
+        <p class="hero-sub">
+          Dive into centuries of Sikh spiritual wisdom and sacred texts.
+        </p>
+      </div>
+
+      <div class="hero-slider" aria-roledescription="carousel" aria-label="Hero image carousel">
+        <img src="assests/images/slide1.png" alt="Slide 1" class="slide active">
+        <img src="assests/images/slide2.png" alt="Slide 2" class="slide">
+        <img src="assests/images/slide3.png" alt="Slide 3" class="slide">
+        <img src="assests/images/slide4.png" alt="Slide 4" class="slide">
+        <img src="assests/images/slide5.jpg" alt="Slide 5" class="slide">
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="preserve-section">
+  <div class="preserve-container">
+
+    <!-- Image -->
+    <div class="preserve-image">
+      <img src="assests/images/Preserve.png" alt="Handwritten Sikh manuscript">
+    </div>
+
+    <!-- Heading -->
+    <div class="preserve-text">
+      <h2>
+        <span class="big">Preserve,</span>
+        <span class="small">What we have</span>
+      </h2>
+    </div>
+  </div>
+
+  <!-- Caption -->
+  <p class="preserve-caption">
+    The handwritten manuscript which contains the Bani of Sri Guru Teg Bahadur 
+    Sahib Ji and bears the signature of Sri Guru Gobind Singh Ji
+  </p>
+</section>
+
+<!-- ================= MANUSCRIPTS SECTION ================= -->
+<section id="manuscripts" class="manuscripts-section">
+  <div class="manuscripts-inner">
+
+    <!-- Heading -->
+    <header class="manuscripts-header">
+      <h2 class="manuscripts-title">
+        Ancient Manu<span class="accent">scripts</span>
+      </h2>
+    </header>
+
+    <!-- Cards wrapper (desktop grid; mobile becomes horizontal snap track) -->
+    <div class="manuscripts-track" id="manuscriptsTrack" role="list">
+      <!-- Card 1 (uses uploaded image path) -->
+      <article class="manuscript-card" role="listitem">
+        <div class="card-image">
+          <img src="assests/images/Sarabloh_Granth.jpg" alt="Sri Sarabloh Granth">
+        </div>
+        <h3 class="card-title">Dhan Sarabloh<br><span class="card-title-sub">(Dhan Sarabloh Guru Granth Sahib Ji)</span></h3>
+        <p class="card-desc">The Sarabloh Granth or Sarabloh Granth literally 'Scripture of Pure Iron'. A voluminous scripture composed of more than 6,500 poetic stanzas.</p>
+        <a class="card-btn" href="resources.html">Learn more</a>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="manuscript-card" role="listitem">
+        <div class="card-image">
+          <img src="assests/images/dasam-granth.jpg" alt="Dasam Guru Granth">
+        </div>
+        <h3 class="card-title">Dhan Dasam<br><span class="card-title-sub">(Dhan Dasam Guru Granth Sahib Ji)</span></h3>
+        <p class="card-desc">The Dasam Granth is a collection of various poetic compositions ...</p>
+        <a class="card-btn" href="resources.html">Learn more</a>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="manuscript-card" role="listitem">
+        <div class="card-image">
+          <img src="assests/images/Sri_Guru_Granth_Sahib_Nishan.jpg" alt="Guru Granth Sahib">
+        </div>
+        <h3 class="card-title">Gyan Guru Granth<br><span class="card-title-sub">(Dhan Guru Granth Sahib Ji)</span></h3>
+        <p class="card-desc">The Guru Granth Sahib is the central holy religious scripture of Sikhism ...</p>
+        <a class="card-btn" href="resources.html">Learn more</a>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="manuscript-card" role="listitem">
+        <div class="card-image">
+          <img src="assests/images/janamsakhi.jpg" alt="Janamsakhi">
+        </div>
+        <h3 class="card-title">Janamsakhi Bahi<br><span class="card-title-sub">(Janamsakhi Bhai Bala ji wali)</span></h3>
+        <p class="card-desc">Bhai Bala Wali janamsakhi, a biography of Guru Nanak compiled ...</p>
+        <a class="card-btn" href="resources.html">Learn more</a>
+      </article>
+
+      <!-- Card 5 -->
+      <article class="manuscript-card" role="listitem">
+        <div class="card-image">
+          <img src="assests/images/Brahm-kavach.jpg" alt="Braham kavach">
+        </div>
+        <h3 class="card-title">Braham kavach<br><span class="card-title-sub">(Braham kavach)</span></h3>
+        <p class="card-desc">Braham Kavach is a profound and spiritually charged Bani ...</p>
+        <a class="card-btn" href="resources.html">Learn more</a>
+      </article>
+    </div>
+
+    <!-- Bottom description -->
+    <p class="manuscripts-footer">
+      Discover rare Puratan manuscripts that preserve the sacred wisdom of Sikh heritage — timeless texts written by hand, now digitally revived for exploration, reflection, and spiritual connection.
+    </p>
+
+  </div>
+</section>
+
+
+<section class="archive-section">
+    <h1><u>Browse the Archive</u></h1>
+
+    <div class="archive-container">
+
+        <!-- Row 1 -->
+        <img src="assests/images/Darbar-sahib.png"  class="img darbar">
+        <img src="assests/images/P.10.png"          class="img p10">
+        <img src="assests/images/meenakari.png"     class="img meenakari">
+        <img src="assests/images/singhs.png"        class="img singhs">
+        <img src="assests/images/suroop.png"        class="img suroop">
+
+        <!-- Row 2 -->
+        <img src="assests/images/hukam-test.png" class="img hukam">
+        <img src="assests/images/Amritsar.png"      class="img amritsar">
+        <img src="assests/images/moolmatra.png"     class="img moolmatra">
+
+        <!-- Row 3 -->
+        <img src="assests/images/Akali.png"         class="img akali">
+        <img src="assests/images/katar.png"         class="img katar">
+        <img src="assests/images/Bhai-Randhir-singh.png" class="img randhir">
+        <img src="assests/images/sword.png"         class="img sword">
+        <img src="assests/images/nihung.png"        class="img nihung">
+
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Subscribe Box -->
+        <div class="footer-subscribe">
+            <div class="subscribe-box">
+                <div class="subscribe-input"></div>
+                <h3>SUBSCRIBE US</h3>
+            </div>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-links">
+            <a href="about.html">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Puratan Granths</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Explore Manuscripts</a>
+        </div>
+
+        <!-- Social + Support -->
+        <div class="footer-social">
+            <div class="icons">
+                <i class="icon instagram"></i>
+                <i class="icon facebook"></i>
+                <i class="icon youtube"></i>
+                <i class="icon twitter"></i>
+            </div>
+            <button class="support-btn">Support us</button>
+        </div>
+
+    </div>
+</footer>
+
+
+  <script src="script.js" defer></script>
+</body>
+</html>

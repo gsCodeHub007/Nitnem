@@ -1,0 +1,114 @@
+/* ===========================
+   ABOUT PAGE BACKGROUND
+=========================== */
+.about-hero {
+    width: 100%;
+    height: 100vh;
+    background-image: url("assests/images/manu-bg-blur.png"); /* <-- YOUR IMAGE LOCATION */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+.about-overlay {
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55); /* dark overlay */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+
+
+/* ===========================
+   TITLE
+=========================== */
+.about-hero .title {
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 40px;
+    font-family: 'Times New Roman', serif;
+}
+
+/* ===========================
+   DESKTOP FLEX LAYOUT
+=========================== */
+.about-layout {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+/* LEFT COLUMN (about paragraph) */
+.about-left {
+    width: 45%;
+    text-align: left;
+}
+
+.about-left .small-title {
+    font-size: 28px;
+    font-family: 'Times New Roman', serif;
+    margin-bottom: 15px;
+}
+
+.about-text {
+    font-size: 16px;
+    line-height: 1.6;
+    font-family: Georgia, serif;
+}
+
+/* RIGHT COLUMN (What we do points) */
+.about-right {
+    width: 45%;
+    text-align: left;
+}
+
+.about-right .small-title {
+    font-size: 28px;
+    font-family: 'Times New Roman', serif;
+    margin-bottom: 15px;
+}
+
+.tasks {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.tasks li {
+    margin-bottom: 12px;
+    font-size: 16px;
+    font-family: Georgia, serif;
+    position: relative;
+}
+
+.tasks li::before {
+    content: "➤";
+    margin-right: 8px;
+    color: #333;
+}
+
+/* ===========================
+   MOBILE RESPONSIVE
+=========================== */
+@media (max-width: 900px) {
+
+    .about-layout {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-left,
+    .about-right {
+        width: 100%;
+        text-align: center;
+    }
+
+    .about-hero .title {
+        font-size: 38px;
+    }
+}
